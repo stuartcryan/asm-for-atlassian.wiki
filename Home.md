@@ -6,8 +6,6 @@
 
 [[Support|support]]
 
-[[Technical Resources|technical-resources]]
-
 # Note - Status of maintenance
 Due to changes in my work and the work I am publishing online, I am no longer using the Atlassian Suite at this time and therefore I have no need to continue maintaining this script.
 
