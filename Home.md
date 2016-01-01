@@ -8,13 +8,14 @@
 
 [[Technical Resources|technical-resources]]
 
-# Note
+# Note - Status of maintenance
 Due to changes in my work and the work I am publishing online, I am no longer using the Atlassian Suite at this time and therefore I have no need to continue maintaining this script.
 
 There are some known bugs with the current release and newer releases of the Atlassian Suite, therefore I am publishing this here so that others can begin to contribute code if they so desire.
 
 If you would like to contribute/take over development please let me know just by raising an issue.
 
+# ASM
 
 The ASM Script for Atlassian (herein referred to as ASM) was designed as a script to better manage the installation and upgrades of the Atlassian suite of products including:
 
