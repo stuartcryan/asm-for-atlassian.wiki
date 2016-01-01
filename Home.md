@@ -19,4 +19,10 @@ So check out all the information on the pages to the left and if you have any qu
 Thanks to our Sponsors:
 A huge thanks goes out to Navicat for [sponsoring me with a license to use Navicat Premium](http://www.navicat.com/) to help in the development, debugging and diagnosis of the ASM for Atlassian script.
 
+![](https://raw.githubusercontent.com/stuartcryan/asm-for-atlassian/master/supportingFiles/navicat_logo.png)
 
+[[ASM Features|asm-features]]
+[[Downloads|downloads]]
+[[Advanced ASM Usage|advanced-asm-usage]]
+[[Support|support]]
+[[Technical Resources|technical-resources]]
