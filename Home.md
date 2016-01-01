@@ -22,7 +22,11 @@ A huge thanks goes out to Navicat for [sponsoring me with a license to use Navic
 ![](https://raw.githubusercontent.com/stuartcryan/asm-for-atlassian/master/supportingFiles/navicat_logo.png)
 
 [[ASM Features|asm-features]]
+
 [[Downloads|downloads]]
+
 [[Advanced ASM Usage|advanced-asm-usage]]
+
 [[Support|support]]
+
 [[Technical Resources|technical-resources]]
